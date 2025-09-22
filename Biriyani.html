@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+ <center>
+<h1>Biriyani</h1>
+</center>
+</head>
+<body>
+  <style>
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff8f0;
+  color: #333;
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+  img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+header {
+  background: #ff6347;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+}
+h5 img{
+  width: 70px;
+}
+nav a {
+  margin: 0 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#menu-toggle {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1001;
+  padding: 10px 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#side-menu {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background: #333;
+  color: white;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  padding-top: 60px;
+}
+
+#side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+#side-menu li {
+  padding: 15px 20px;
+  border-bottom: 1px solid #444;
+}
+
+#side-menu li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+#side-menu.open {
+  left: 0;
+}
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+.food-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.food-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 200px;
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+}
+
+.food-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+button {
+  background: #ff6347;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+
+  </style>
+    <div class="food-items">
+      <div class="food-card">
+       
+        <a href="Food/Biryani/Chicken Biriyani .html"> <img src="Food/Biryani/Chicken Biriyani.jpg" alt="Biriyani"></a>
+       <h3>Chicken Biriyani</h3>
+        <p>₹150</p>
+         <button onclick="addToCart('Chicken Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+       
+       <a href="Food/Biryani/Chilli Chicken.html"> <img src="Food/Biryani/Chilli chicken Biryani.jpg" alt="Biriyani"></a>
+        <h3>Chilli Chicken Biriyani</h3> 
+        <p>₹200</p>
+        <button onclick="addToCart('Chilli chicken Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Biryani/Egg Biriyani.html"><img src="Food/Biryani/Egg Biriyani.jpg" alt="Biriyani"></a>
+        <h3>Egg Biriyani</h3>
+        <p>₹80</p>
+        <button onclick="addToCart('Egg Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+       <a href="Food/Biryani/Kuska Biriyani.html"> <img src="Food/Biryani/kuska Biriyani.jpg" alt="Biriyani"></a>
+        <h3>kuska Biriyani</h3>
+        <p>₹60</p>
+        <button onclick="addToCart('kuska Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Biryani/Mutton Biriyani.html"><img src="Food/Biryani/Mutton Biriyani.jpg" alt="Biriyani"></a>
+        <h3>Mutton Biriyani</h3>
+        <p>₹250</p>
+        <button onclick="addToCart('Mutton Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+       <a href="Food/Biryani/Pannier Biriyani.html"> <img src="Food/Biryani/Pannier Biriyani.jpg" alt="Biriyani"></a>
+        <h3>Pannier Biriyani</h3>
+        <p>₹300</p>
+        <button onclick="addToCart('Pannier Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Biryani/Thendukal Chicken Biriyani.html"><img src="Food/Biryani/Thendukal chicken Biryani.jpg" alt="Biriyani"></a>
+        <h3>Thendukal chicken Biriyani</h3>
+        <p>₹400</p>
+        <button onclick="addToCart('Thendukal Chicken Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+       <a href="Food/Biryani/Veg Biriyani.html"> <img src="Food/Biryani/Veg Biriyani.jpg" alt="Biriyani"></a>
+        <h3>Veg Biriyani</h3>
+        <p>₹60</p>
+        <button onclick="addToCart('Veg Biriyani')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Biryani/White Biriyani.html"><img src="Food/Biryani/White Biriyani.jpg" alt="Biriyani"></a>
+        <h3>White Biriyani</h3>
+        <p>₹200</p>
+        <button onclick="addToCart('White Biriyani')">Add to Cart</button>
+      </div>
+    </div>
+  <footer>
+    <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

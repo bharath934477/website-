@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<center>
+    <h1>Ice Cream</h1>
+    </center>
+    <body>
+      <style>
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    h1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items:center;
+    }
+    h5 img{
+      width: 70px;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+      img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+    
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+    
+    .food-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    
+    .food-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 200px;
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+    
+    .food-card:hover {
+      transform: scale(1.05);
+    }
+    
+    .food-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    
+    button {
+      background: #ff6347;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      margin-top: 0.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    
+    
+      </style>
+        <div class="food-items">
+          <div class="food-card">
+           <a href="Food/Ice cream/Bariees ice cream.html"><img src="Food/Ice cream/Bariees ice cream.jpg" alt="Ice Cream"></a> 
+            <h3>Bariees Ice Cream</h3>
+            <p>₹79</p>
+             <button onclick="addToCart('Bariees ice Cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+           
+            <a href="Food/Ice cream/Chocolate ice cream.html"><img src="Food/Ice cream/Chocolate ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Chocolate ice cream</h3> 
+            <p>₹69</p>
+            <button onclick="addToCart(' Chocolate ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Coffee ice cream.html"><img src="Food/Ice cream/Coffee ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Coffee ice cream</h3>
+            <p>₹59</p>
+            <button onclick="addToCart('Coffee ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Cookies ice cream.html"><img src="Food/Ice cream/cookies ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Cookies ice cream</h3>
+            <p>₹49</p>
+            <button onclick="addToCart('Cookies ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Dry Fruites ice cream.html"><img src="Food/Ice cream/Dry Fruits ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Dry Fruits ice cream</h3>
+            <p>₹99</p>
+            <button onclick="addToCart('Dry Fruits ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Gulab jamum ice cream.html"><img src="Food/Ice cream/Gulab jamun ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Gulab jamun ice cream</h3>
+            <p>₹129</p>
+            <button onclick="addToCart('Gulab jamun ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Mango ice cream.html"><img src="Food/Ice cream/mango ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Mango ice cream</h3>
+            <p>₹39</p>
+            <button onclick="addToCart('Mango ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Pann ice.html"><img src="Food/Ice cream/Paan ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Paan ice cream</h3>
+            <p>₹99</p>
+            <button onclick="addToCart('Paan ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Roasted ice cream.html"><img src="Food/Ice cream/roasted ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Roasted ice cream</h3>
+            <p>₹59</p>
+            <button onclick="addToCart('Roasted ice cream')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Ice cream/Tender ice cream.html"><img src="Food/Ice cream/Tender ice cream.jpg" alt="Ice Cream"></a>
+            <h3>Tender ice cream</h3>
+            <p>₹89</p>
+            <button onclick="addToCart('Tender ice cream')">Add to Cart</button>
+          </div>
+        </div>
+      <footer>
+        <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+      </footer>
+    
+      <script src="script.js"></script>
+    </body>
+    </html>

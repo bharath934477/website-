@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+ <center>
+<h1>Rice</h1>
+</center>
+<body>
+  <style>
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff8f0;
+  color: #333;
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header {
+  background: #ff6347;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+}
+h5 img{
+  width: 70px;
+}
+nav a {
+  margin: 0 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+.food-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.food-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 200px;
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+}
+
+.food-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+button {
+  background: #ff6347;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+
+  </style>
+    <div class="food-items">
+      <div class="food-card">
+        <a href="Food/Rice/Chicken Fried Rice.html"><img src="Food/Rice/Chicken fried rice.jpeg" alt="Rice"></a>
+        <h3>Chicken Fried Rice</h3>
+        <p>₹99</p>
+         <button onclick="addToCart('Chicken Fried Rice')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+       
+        <a href="Food/Rice/Chicken Rice.html"><img src="Food/Rice/Chicken rice.jpg" alt="Rice"></a>
+        <h3>Chicken Rice</h3> 
+        <p>₹79</p>
+        <button onclick="addToCart('Chicken Rice')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Rice/Curd Rice.html"><img src="Food/Rice/Curd rice.jpeg" alt="Rice"></a>
+        <h3>Curd Rice</h3>
+        <p>₹49</p>
+        <button onclick="addToCart('Curd Rice')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Rice/Egg Fried Rice.html"><img src="Food/Rice/Egg fried rice.jpeg" alt="Rice"></a>
+        <h3>Egg Fried Rice</h3>
+        <p>₹69</p>
+        <button onclick="addToCart('Egg Fried Rice')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Rice/Lemon Rice.html"><img src="Food/Rice/Lemon rice.jpeg" alt="Rice"></a>
+        <h3>Lemon Rice</h3>
+        <p>₹59</p>
+        <button onclick="addToCart('Lemon Rice')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Rice/Pannier Fried Rice.html"><img src="Food/Rice/paneer fried rice.jpeg" alt="Rice"></a>
+        <h3>Paneer Fried Rice</h3>
+        <p>₹199</p>
+        <button onclick="addToCart('Paneer Fried Rice')">Add to Cart</button>
+      </div>
+      <div class="food-card">
+        <a href="Food/Rice/Tomato Ri ce.html"><img src="Food/Rice/Tomato rice.jpeg" alt="Rice"></a>
+        <h3>Tomato Rice</h3>
+        <p>₹99</p>
+        <button onclick="addToCart('Tomato Rice')">Add to Cart</button>
+      </div>
+      
+    </div>
+  <footer>
+    <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

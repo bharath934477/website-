@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Top Center Success Toast</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+      }
+      :root {
+        --dark: #34495E;
+        --light: #ffffff;
+        --success: #10bf0a;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background: var(--dark);
+      }
+      .notifications {
+        position: fixed;
+        top: 20px; /* Position at the top */
+        left: 50%;
+        transform: translateX(-50%);
+      }
+      .toast {
+        width: 400px;
+        position: relative;
+        overflow: hidden;
+        list-style: none;
+        border-radius: 4px;
+        padding: 16px 17px;
+        margin-bottom: 10px;
+        background: var(--light);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        animation: show_toast 0.3s ease forwards;
+      }
+      @keyframes show_toast {
+        0% { transform: scale(0.8); opacity: 0; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+      .toast.hide {
+        animation: hide_toast 0.3s ease forwards;
+      }
+      @keyframes hide_toast {
+        0% { transform: scale(1); opacity: 1; }
+        100% { transform: scale(0.8); opacity: 0; }
+      }
+      .toast::before {
+        position: absolute;
+        content: "";
+        height: 3px;
+        width: 100%;
+        bottom: 0;
+        left: 0;
+        background: var(--success);
+        animation: progress 5s linear forwards;
+      }
+      @keyframes progress {
+        100% { width: 0%; }
+      }
+      .toast i:first-child {
+        font-size: 1.75rem;
+        color: var(--success);
+        margin-right: 12px;
+      }
+      .toast span {
+        font-size: 1.07rem;
+      }
+      .toast i:last-child {
+        color: #aeb0d7;
+        cursor: pointer;
+      }
+      .toast i:last-child:hover {
+        color: var(--dark);
+      }
+      .btn {
+        border: none;
+        outline: none;
+        cursor: pointer;
+        color: var(--light);
+        font-size: 1.2rem;
+        padding: 10px 20px;
+        border-radius: 4px;
+        background: var(--success);
+      }
+    </style>
+  </head>
+  <body>
+    <ul class="notifications"></ul>
+    <button class="btn" id="successBtn">Order</button>
+
+    <script>
+      const notifications = document.querySelector(".notifications");
+      const button = document.getElementById("successBtn");
+
+      const createSuccessToast = () => {
+        const toast = document.createElement("li");
+        toast.className = "toast";
+        toast.innerHTML = `
+          <div style="display:flex;align-items:center;">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Ordered: This Food.</span>
+          </div>
+          <i class="fa-solid fa-xmark" onclick="removeToast(this.parentElement)"></i>
+        `;
+        notifications.appendChild(toast);
+        toast.timeoutId = setTimeout(() => removeToast(toast), 5000);
+      }
+
+      const removeToast = (toast) => {
+        toast.classList.add("hide");
+        if (toast.timeoutId) clearTimeout(toast.timeoutId);
+        setTimeout(() => toast.remove(), 300);
+      }
+
+      button.addEventListener("click", () => {
+        createSuccessToast();
+        button.textContent = "Ordered";
+      });
+    </script>
+  </body>
+</html>

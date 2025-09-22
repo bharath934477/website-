@@ -1,0 +1,288 @@
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff8f0;
+  color: #333;
+  background-image:url('Food/Burger/Burger.jpg');
+  background-repeat:no-repeat;
+  background: white;
+  align-items: center;
+  
+}
+  
+    .search-container {
+      display: flex;
+      position: relative;
+      align-items: center;
+    }
+.input-group{
+  display: flex;
+  position: relative;
+  width: 10cm;
+}
+    #searchBar {
+      
+      padding: 10px;
+      font-size: 16px;
+      box-sizing: border-box;
+      width: 10cm;
+      border-radius: 5rem;
+    }
+
+    #searchBtn {
+      padding: 10px 15px;
+      background-color: orangered;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      
+    }
+
+    #searchBtn:hover {
+      background-color: orangered;
+    }
+
+    ul#itemList {
+      width: 10cm;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      max-height: 150px;
+      overflow-y: auto;
+      border: 1px solid #ccc;
+      background-color: orangered;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: none;
+      z-index: 1;
+    }
+
+    ul#itemList li {
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    ul#itemList li:hover {
+      background-color: orangered;
+    }
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24
+}
+a{
+  text-decoration: none;
+  color:white;
+}
+
+
+h1,h2,h3,h4{
+  text-transform: capitalize;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+
+}
+.nav-btn svg{
+  fill:var(#ccc);
+  position: fixed;
+  top: 5%;
+  left: 5%;
+  cursor: pointer;
+  text-align: right;
+}
+#nav-check{
+  display: none;
+}
+#nav-check:checked ~ .navbar{
+transform: translateX(0);
+}
+
+#menu-toggle {
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 1001;
+  padding: 30px 30px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#side-menu {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background: #333;
+  color: white;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  padding-top: 60px;
+}
+
+#side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+#side-menu li {
+  padding: 15px 20px;
+  border-bottom: 1px solid #444;
+}
+
+#side-menu li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+#side-menu.open {
+  left: 0;
+}
+.btn-button{
+  background: rgb(7, 151, 7);
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  border-radius: 5rem;
+}
+header {
+  background: #ff6347;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+  
+}
+img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+ #home .search-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px;
+  gap:10px;
+  border-radius:5rem;
+}
+
+.search-input {
+  padding: 16px 16px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius:5rem;
+  outline: none;
+  padding: 0 10px;
+  height: 40px;
+}
+.searchBar{
+  border-radius:5rem;
+}
+.search-button {
+  padding: 10px 10px;
+  font-size: 16px;
+  background-color: orangered;
+  color: white;
+  border: 2px solid orangered;
+  border-radius: 5rem;
+  cursor: pointer;
+  height: 40px;
+  border: none;
+}
+.form-control{
+  padding: 16px 16px;
+  font-size: 16px;
+  border: 1px solid #635e5e;
+  border-radius: 5rem;
+  outline: none;
+  padding: 0 10px;
+  height: 40px;
+}
+
+.search-button:hover {
+  background-color: orangered;
+}
+h5 img{
+  width: 70px;
+} 
+h2,h1,p{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+}
+h3{
+  text-align: center;
+}
+nav a {
+  margin: 0 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem;
+  text-align: center;
+}
+
+.food-items {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+
+}
+
+.food-card {
+  
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 200px;
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.food-card:hover {
+  transform: scale(1.05);
+}
+
+.food-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+button {
+  background: #ff6347;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+h3{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+@media screen and(min-width: 450px) {
+  .navbar{
+    width: 35%;
+    max-width: 25rem;
+  }
+}

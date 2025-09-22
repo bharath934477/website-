@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tasty Food - About</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      background-image: url(Food/foods.jpg);
+    }
+
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem;
+      background-color: #fff8f0;
+    }
+
+    .about {
+      max-width: 800px;
+      margin: auto;
+      padding: 1.5rem;
+      border: 2px solid #ff6347;
+      border-radius: 8px;
+      background-color: white;
+    }
+
+    .learn-more {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background-color: #ff6347;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .learn-more:hover {
+      background-color: #e5533d;
+    }
+
+    .more-details {
+      display: none;
+      margin-top: 1rem;
+      color: #333;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tasty Food</h1>
+   
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>About Us</h2>
+      <p>Welcome to Tasty Food, where passion meets flavor. We are a team of culinary enthusiasts dedicated to bringing you mouth-watering dishes made from the freshest ingredients.</p>
+      <p>Our mission is to offer a delightful food experience whether you're dining in or ordering online. Come taste the love in every bite!</p>
+      <a class="learn-more" onclick="toggleDetails()">Learn More</a>
+
+      <div class="more-details" id="moreDetails">
+        <p>At Foodie's Delight, we believe food is more than just sustenance — it's an experience. Our chefs bring flavors from around the world to your plate, ensuring each dish is a celebration of culture and creativity.</p>
+        <p>We also support local farmers and use organic produce whenever possible. Our cozy ambiance and friendly staff are here to make your visit unforgettable.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDetails() {
+      const details = document.getElementById('moreDetails');
+      if (details.style.display === 'none' || details.style.display === '') {
+        details.style.display = 'block';
+      } else {
+        details.style.display = 'none';
+      }
+    }
+  </script>
+</body>
+</html>

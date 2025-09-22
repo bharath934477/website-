@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<center>
+    <h1>Mogito</h1>
+    </center>
+    <body>
+      <style>
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    h1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items:center;
+    }
+    h5 img{
+      width: 70px;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+    
+    .food-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    
+    .food-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 200px;
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+    
+    .food-card:hover {
+      transform: scale(1.05);
+    }
+    
+    .food-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    
+    button {
+      background: #ff6347;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      margin-top: 0.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    
+    
+      </style>
+        <div class="food-items">
+          <div class="food-card">
+            <a href="Food/Mogito/Blue mogito.html"><img src="Food/Mogito/Blue mogito.webp" alt="Mogito"></a>
+            <h3>Blue mogito</h3>
+            <p>₹49</p>
+             <button onclick="addToCart('Blue mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+           
+            <a href="Food/Mogito/Blueberry vmogito.html"><img src="Food/Mogito/Blueberry mogito.jpg" alt="Mogito"></a>
+            <h3>Blueberry mogito</h3> 
+            <p>₹129</p>
+            <button onclick="addToCart(' Blueberry mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Mogito/Blue lemon mogito.html"><img src="Food/Mogito/Bule lemon mogito.webp" alt="Mogito"></a>
+            <h3>Bule lemon mogito</h3>
+            <p>₹149</p>
+            <button onclick="addToCart('Bule lemon mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Mogito/Green mogito.html"><img src="Food/Mogito/Green mogito.webp" alt="Mogito"></a>
+            <h3>Green mogito</h3>
+            <p>₹35</p>
+            <button onclick="addToCart('Green mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Mogito/Lemon juice mogito.html"><img src="Food/Mogito/Lemon juice mogito.webp" alt="Mogito"></a>
+            <h3>Lemon juice mogito</h3>
+            <p>₹49</p>
+            <button onclick="addToCart('Lemon juice mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+           <a href="Food/Mogito/Mint mogito.html"><img src="Food/Mogito/Mint mogito.webp" alt="Mogito"></a> 
+            <h3>Mint mogito</h3>
+            <p>₹99</p>
+            <button onclick="addToCart('Mint mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Mogito/Red mint mogito.html"><img src="Food/Mogito/Red mint mogito.jpg" alt="Mogito"></a>
+            <h3>Red mint mogito</h3>
+            <p>₹129</p>
+            <button onclick="addToCart('Red mint mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Mogito/Red mogito.html"><img src="Food/Mogito/Red mogito.jpg" alt="Mogito"></a>
+            <h3>Red mogito</h3>
+            <p>₹49</p>
+            <button onclick="addToCart('Red mogito')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Mogito/Lemon mogito.html"><img src="Food/Mogito/Lemon mogito.webp" alt="Mogito"></a>
+            <h3>Lemon mogito</h3>
+            <p>₹29</p>
+            <button onclick="addToCart('Lemon mogito')">Add to Cart</button>
+          </div>
+        </div>
+      <footer>
+        <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+      </footer>
+    
+      <script src="script.js"></script>
+    </body>
+    </html>

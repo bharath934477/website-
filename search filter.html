@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>5cm Centered Search</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      background-color: #f8f8f8;
+      display: flex;
+      justify-content: center;
+    }
+
+    .search-container {
+      display: flex;
+      position: relative;
+    }
+
+    #searchBar {
+      width: 5cm;
+      padding: 10px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    #searchBtn {
+      padding: 10px 15px;
+      background-color: #007bff;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #searchBtn:hover {
+      background-color: #0056b3;
+    }
+
+    ul#itemList {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      max-height: 150px;
+      overflow-y: auto;
+      border: 1px solid #ccc;
+      background-color: #fff;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: none;
+      z-index: 1;
+    }
+
+    ul#itemList li {
+      padding: 8px;
+      cursor: pointer;
+    }
+
+    ul#itemList li:hover {
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="search-container">
+    <input type="text" id="searchBar" placeholder="Search..." onkeyup="filterItems()" />
+    <button id="searchBtn" onclick="filterItems()">Search</button>
+    <ul id="itemList">
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Orange</li>
+      <li>Mango</li>
+      <li>Grapes</li>
+      <li>Strawberry</li>
+    </ul>
+  </div>
+
+  <script>
+    function filterItems() {
+      const input = document.getElementById('searchBar').value.toLowerCase();
+      const list = document.getElementById('itemList');
+      const items = list.querySelectorAll('li');
+      let hasMatch = false;
+
+      items.forEach(item => {
+        if (item.textContent.toLowerCase().includes(input) && input !== '') {
+          item.style.display = 'block';
+          hasMatch = true;
+        } else {
+          item.style.display = 'none';
+        }
+      });
+
+      list.style.display = hasMatch ? 'block' : 'none';
+    }
+  </script>
+
+</body>
+</html>

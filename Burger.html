@@ -1,0 +1,157 @@
+<!DOCTYPE html> 
+<body>
+  
+    <center>
+    <h1>Burger</h1>
+    </center>
+    <body>
+      <style>
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    h1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items:center;
+    }
+    h5 img{
+      width: 70px;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+    
+    .food-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    
+    .food-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 200px;
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+    
+    .food-card:hover {
+      transform: scale(1.05);
+    }
+    
+    .food-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    
+    button {
+      background: #ff6347;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      margin-top: 0.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    
+    
+      </style>
+        <div class="food-items">
+          <div class="food-card">
+            <a href="Food/Burger/Burger.html"><img src="Food/Burger/Cheese Burger.jpeg" alt="Burger"></a>
+            <h3>Cheese Burger</h3>
+            <p>₹99</p>
+             <button onclick="addToCart('Cheese Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+           
+            <img src="Food/Burger/Chicken Burger.jpg" alt="Burger">
+            <h3>Chicken Burger</h3> 
+            <p>₹129</p>
+            <button onclick="addToCart(' Chicken Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <img src="Food/Burger/Dile Fried Burger.jpg" alt="Burger">
+            <h3>Dile Fried Burger</h3>
+            <p>₹149</p>
+            <button onclick="addToCart('Dile Fried Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Burger/Double Grilled burger.html"><img src="Food/Burger/Double Grilled Burger.jpg" alt="Burger"></a>
+            <h3>Double Grilled Burger</h3>
+            <p>₹249</p>
+            <button onclick="addToCart('Double Grilled Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Burger/Fish Fillet Burger.html"><img src="Food/Burger/Fish Fillet Burger.jpg" alt="Burger"></a>
+            <h3>Fish Fillet Burger</h3>
+            <p>₹229</p>
+            <button onclick="addToCart('Fish Fillet Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Burger/Grilled burger.html"><img src="Food/Burger/Grilled Burger.jpg" alt="Burger"></a>
+            <h3>Grilled Burger</h3>
+            <p>₹199</p>
+            <button onclick="addToCart('Grilled Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Burger/Stffed Burger.html"><img src="Food/Burger/stuffed Burger.jpeg" alt="Burger"></a>
+            <h3>Stuffed Burger</h3>
+            <p>₹129</p>
+            <button onclick="addToCart('stuffed Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Burger/Tanagi Burger.html"><img src="Food/Burger/Tanagi Burger.jpg" alt="Burger"></a>
+            <h3>Tanagi Burger</h3>
+            <p>₹399</p>
+            <button onclick="addToCart('Tanagi Burger')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Burger/Veg Burger.html"><img src="Food/Burger/veg Burger.jpeg" alt="Burger"></a>
+            <h3>Veg Burger</h3>
+            <p>₹99</p>
+            <button onclick="addToCart('Veg Burger')">Add to Cart</button>
+          </div>
+        </div>
+      <footer>
+        <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+      </footer>
+    
+      <script src="script.js"></script>
+    </body>
+    </html>

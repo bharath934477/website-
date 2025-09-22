@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<center>
+    <h1>Pasta</h1>
+    </center>
+    <body>
+      <style>
+    
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    h1{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background: #ff6347;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items:center;
+    }
+    h5 img{
+      width: 70px;
+    }
+    nav a {
+      margin: 0 1rem;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+img{
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+}
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+    
+    .food-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    
+    .food-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 200px;
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+    
+    .food-card:hover {
+      transform: scale(1.05);
+    }
+    
+    .food-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    
+    button {
+      background: #ff6347;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      margin-top: 0.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    
+    
+      </style>
+        <div class="food-items">
+          <div class="food-card">
+            <a href="Food/Pasta/Cheese Chicken Pasta.html"><img src="Food/Pasta/cheese chicken pasta.jpg" alt="pasta"></a>
+            <h3>Cheese Chicken Pasta</h3>
+            <p>₹149</p>
+             <button onclick="addToCart('Cheese Chicken pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+           
+            <a href="Food/Pasta/Cheese Pannier.html"><img src="Food/Pasta/cheese pannier pasta.jpg" alt="Pasta"></a>
+            <h3>Cheese Pannier Pasta</h3> 
+            <p>₹199</p>
+            <button onclick="addToCart('Cheese Pannier Pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/Cheese Veg Pasta.html"><img src="Food/Pasta/cheese veg pasta.jpg" alt="Pasta"></a>
+            <h3>Cheese Veg Pasta</h3>
+            <p>₹129</p>
+            <button onclick="addToCart('Cheese Veg Pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/Chicken Pasta.html"><img src="Food/Pasta/chicken pasta.jpeg" alt="Pasta"></a>
+            <h3>Chicken Pasta</h3>
+            <p>₹299</p>
+            <button onclick="addToCart('Chicken Pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/Gravy Pasta.html"><img src="Food/Pasta/Gravy pasta.jpeg" alt="Pasta"></a>
+            <h3>Gravy Pasta</h3>
+            <p>₹199</p>
+            <button onclick="addToCart('Gravy Pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/Malabar Pasta.html"><img src="Food/Pasta/Malabar pasta.jpeg" alt="Pasta"></a>
+            <h3>Malabar pasta</h3>
+            <p>₹399</p>
+            <button onclick="addToCart('Malabar Pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/Masala Pasta.html"><img src="Food/Pasta/Masala pasta.jpeg" alt="Pasta"></a>
+            <h3>Masala Pasta</h3>
+            <p>₹199</p>
+            <button onclick="addToCart('Masala pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/White Pasta.html"><img src="Food/Pasta/White pasta.jpeg" alt="Pasta"></a>
+            <h3>White Pasta</h3>
+            <p>₹299</p>
+            <button onclick="addToCart('White Pasta')">Add to Cart</button>
+          </div>
+          <div class="food-card">
+            <a href="Food/Pasta/White Veg Pasta.html"><img src="Food/Pasta/White veg pasta.jpeg" alt="Pasta"></a>
+            <h3>White Veg pasta</h3>
+            <p>₹199</p>
+            <button onclick="addToCart('White Veg Pasta')">Add to Cart</button>
+          </div>
+        </div>
+      <footer>
+        <p>&copy; 2025 Tasty Food. All rights reserved.</p>
+      </footer>
+    
+      <script src="script.js"></script>
+    </body>
+    </html>

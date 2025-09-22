@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <form id="search-form" role="search">
+        <input type="search" id="search-input" name="q" placeholder="Search..." aria-label="Search through site content">
+        <button type="submit">Search</button>
+    </form>
+            <ul id="searchable-list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li><a href="food.html">bharath</a></li>
+    </ul>
+</head>
+<body>
+      <style>
+      #search-form {
+  display: flex;
+  align-items: center; /* Center items vertically */
+  /* Add any desired styling for the form */
+}
+
+#search-input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  /* Add any desired styling for the input */
+}
+li{
+      visibility: none;
+}
+button {
+  padding: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  /* Add any desired styling for the button */
+}
+      </style>
+
+  <script>const searchInput = document.getElementById('search-input');
+    const searchableList = document.getElementById('searchable-list');
+
+    searchInput.addEventListener('input', () => {
+        const searchText = searchInput.value.toLowerCase();
+
+        // Loop through the list items and hide or show based on search text
+        searchableList.querySelectorAll('li').forEach(listItem => {
+            const listItemText = listItem.textContent.toLowerCase();
+            if (listItemText.indexOf(searchText) > -1) {
+                listItem.style.display = ''; // Show
+            } else {
+                listItem.style.display = 'none'; // Hide
+            }
+        });
+    });
+  </script>  
+</body>
+</html>
